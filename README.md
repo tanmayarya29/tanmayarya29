@@ -122,6 +122,10 @@ Welcome to my GitHub profile! I'm a software developer with a passion for creati
 
 
 ## 🎁 Currently building
+**[Prontus](https://tanmayarya29.github.io/prontus/)**: open source, offline voice control for Mac in English, Hindi and Hinglish, and a [Skydive alternative](https://tanmayarya29.github.io/prontus/skydive-alternative.html). [Code](https://github.com/tanmayarya29/prontus).
+
+**[QwikApply](https://qwikapply.vercel.app/)**: an [open source auto apply tool](https://qwikapply.vercel.app/open-source-auto-apply) for software jobs, with a free [UPSC and IBPS photo resizer](https://qwikapply.vercel.app/photo-signature-resizer). [Code](https://github.com/tanmayarya29/qwikapply).
+
 **[Jingle Heist](https://jingleheist.vercel.app/)**: an online white elephant gift swap game for office and remote teams. Also at [jingleheist.github.io](https://jingleheist.github.io/).
 
 ## Conclusion
